@@ -1,1 +1,2 @@
-# Configuring Proxmox
+# Proxmox installation
+This guide assumes that a base image of Proxmox is already installed. Instructions for initial installation can be found on the [Proxmox website](https://pve.proxmox.com/wiki/Installation). 
