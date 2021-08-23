@@ -1,5 +1,3 @@
-## Deploying Kubernetes using Terraform
-
 QTY 1: Digital Ocean Load Balancer  
 
 QTY 1: Digital Ocean Kubernetes
